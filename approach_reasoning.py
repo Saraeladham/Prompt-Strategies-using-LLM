@@ -22,7 +22,7 @@ load_dotenv()
 # initialize the LLM Model
 def load_model()->ChatGroq:
     model = ChatGroq(
-        api_key = os.getenv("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"),
+        api_key = os.getenv("GROQ_API_KEY"),
         model_name = "qwen/qwen3-32b",
         temperature = 0.3,
         max_tokens = 500
